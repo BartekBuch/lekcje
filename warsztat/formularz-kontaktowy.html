@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <title>MotoPunkt – Warsztat samochodowy | Formularz kontaktowy</title>
+</head>
+<body>
+    <header>
+        <img src="grafika/logo.png" alt="logo" width="150" height="150"><a href="#Start"></a>
+        <hgroup>
+        <h1>MotoPunkt</h1>
+        <p>Twoje auto w dobrych rękach – warsztat samochodowy z pasją</p>
+        </hgroup>
+        <nav>
+            <ul>
+                <li><a href="index.html">Strona Głowna</a></li>
+                <li><a href="o-mnie.html">O mnie</a></li>
+                <li><a href="cennik.html">Cennik</a></li>
+                <li><a href="formularz-kontaktowy.html" aria-current="page">Formularz kontaktowy</a></li>
+            </ul>
+        </nav>
+    </header>
+    <aside>
+        <h2>Wykonujemy</h2>
+        <ul>
+            <li>Wymiana Oleju i filtrow</li>
+            <li>Diagnostyka komputerowa</li>
+            <li>Naprawa ukladu hamulcowego</li>
+            <li>Wymiana rozrzadu</li>
+            <li>Naprawa zawieszenia</li>
+            <li>Geometria koł</li>
+            <li>Serwis klimatyzacji</li>
+            <li>Wymiana i wyważanie opon</li>
+            <li>Wymiana akumulatora</li>
+            <li>Przygotowanie do przeglądu</li>
+        </ul>
+        <p>Zadzwoń i umów wizytę:<a href="tel:+48600123456">600 123 456</a></p>
+    </aside>
+    <main>
+        <h2>Formularz kontaktowy</h2>
+        <p>Masz pytanie lub chcesz umowic wizytę? Wypełnij poniższy formularz, a skontaktujemy się z tobą najszybciej, jak to możliwe - zwykle w ciągu jednego dnia roboczego.</p>
+        <caption>Dane kontaktowe warsztatu</caption>
+        <table>
+            <tr>
+                <th>Adres</th>
+                <td>ul. Tłokowa 12, 00-123 Kołowo</td>
+            </tr>
+            <tr>
+                <th>Telefon</th>
+                <td>600 123 456</td>
+            </tr>
+            <tr>
+                <th>E-mail</th>
+                <td>kontakt@motopunkt.example</td>
+            </tr>
+            <tr>
+                <th>Godziny pracy</th>
+                <td>pon - pt 8:00 - 18:00, sob 9:00 - 14:00</td>
+            </tr>
+        </table>
+        <form>
+            <fieldset>
+                <legend>Twoje Dane</legend>
+                    <label for="imie">Imię i nazwisko</label><br>
+                    <input type="text" required placeholder="np. Anna Nowak"><br>
+                    <label for="e-mail">e-mail</label><br>
+                    <input type="email" required placeholder="np. anna@poczta.pl"><br>
+                    <label for="telefon">Telefon</label><br>
+                    <input type="text" placeholder="np. 500 100 200">
+            </fieldset>
+            <fieldset>
+                <legend>Dane pojazdu</legend>
+                <label for="">Marka samochodu</label><br>
+                <select name="" id="" required>
+                    <option value="">-- wybierz markę --</option>
+                    <option value="">BMW</option>
+                    <option value="">Toyota</option>
+                    <option value="">Honda</option>
+                    <option value="">Lexus</option>
+                </select><br>
+                <label for="">Rok produkcji</label><br>
+                <input type="text" placeholder="np. 2014"><br>
+                <label for="">Rodzaj paliwa</label><br>
+                <input type="radio" name="paliwo">
+                <label for="">benzyna</label>
+                <input type="radio" name="paliwo">
+                <label for="">diesel</label>
+                <input type="radio" name="paliwo">
+                <label for="">hybryda</label>
+                <input type="radio" name="paliwo">
+                <label for="">LPG</label>
+            </fieldset>
+            <fieldset>
+                <legend>Twoja wiadomość</legend>
+                <label>Interesuje mnie</label><br>
+                <input type="checkbox" name="wiad">
+                <label>Przegląd</label>
+                <input type="checkbox" name="wiad">
+                <label for="">hamulce</label>
+                <input type="checkbox" name="wiad">
+                <label for="">zawieszenie</label>
+                <input type="checkbox" name="wiad">
+                <label for="">Diagnostyka</label><br>
+                <label for="">Opis problemu</label>
+                <textarea required placeholder="Opisz krotko, co dzieje się z Twoim autem..."></textarea>
+                <input type="checkbox" required>
+                <label for="">Wyrażam zgodę na kontakt w sprawie zapytania</label>
+            </fieldset>
+            <section class="przyciski">
+                <input type="submit" value="Wyślij">
+                <input type="reset" value="Wyszyść">
+            </section>
+
+        </form>
+    </main>
+    <footer>
+        <p>© 2026 MotoPunkt – Warsztat samochodowy, ul. Tłokowa 12, 00-123 Kołowo</p>
+        <p>Strona wykonana przez: <b>Bartosza Buchnowskiego</b></p>
+    </footer>
+</body>
+</html>
